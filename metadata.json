@@ -1,0 +1,6 @@
+{
+  "name": "Resume Builder",
+  "description": "A split-screen, professional resume builder with live A4 preview, dynamic fields, real-time validation, auto-save, PDF export, and full-stack data persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
